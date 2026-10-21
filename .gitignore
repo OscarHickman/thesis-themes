@@ -1,11 +1,33 @@
+# --- Python bytecode ---
 __pycache__/
-*.pyc
+*.py[cod]
+
+# --- Packaging / build ---
 *.egg-info/
 build/
 dist/
+
+# --- Tool caches ---
 .pytest_cache/
 .ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+.ipynb_checkpoints/
+
+# --- Generated figures (style demos) ---
 *.pdf
-.venv/
+
+# --- Environments and secrets ---
+.venv*/
 venv/
+.env
+
+# --- Editors, OS, local agent state ---
+.vscode/
+.idea/
+*.swp
+*~
 .DS_Store
+.claude/
+CLAUDE.local.md
