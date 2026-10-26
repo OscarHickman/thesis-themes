@@ -31,3 +31,62 @@ venv/
 .DS_Store
 .claude/
 CLAUDE.local.md
+
+# =====================================================================
+# Added 2026-10-26 (cross-repo .gitignore audit): rules this file lacked
+# =====================================================================
+
+# ---- Python environments and tool caches ----
+.hypothesis/
+htmlcov/
+*.o
+*.so
+
+# ---- SLURM / HPC output ----
+slurm-*.out
+slurm-*.err
+*.out
+*.err
+*.log
+logs/
+core.[0-9]*
+.nfs*
+
+# ---- Bulk data, simulation products and trained models (live on /cosma5-8) ----
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.fits
+*.pkl
+*.parquet
+*.pt
+*.pth
+*.ckpt
+
+# ---- Talk / presentation figure scripts (kept on disk, never tracked) ----
+/talks/
+
+# ---- Secrets ----
+.env.*
+
+# ---- Local agent / editor state ----
+CLAUDE.md
+GEMINI.md
+.cursor/
+.gemini/
+.serena/
+.playwright-mcp/
+.antigravity*/
+*.swo
+
+# ---- Markdown is ignored by default ----
+# Agent notes, plans, reviews, drafts and dated write-ups stay on disk but out
+# of git. Real documentation is re-included by name; add a line here for a
+# new doc (or `git add -f` it).
+*.md
+!README.md
+!AGENTS.md
+!CHANGELOG.md
+!CONTRIBUTING.md
+!LICENSE.md
