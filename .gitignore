@@ -19,7 +19,7 @@ dist/
 *.pdf
 
 # --- Environments and secrets ---
-.venv*/
+.venv*
 venv/
 .env
 
